@@ -1,0 +1,10 @@
+{
+  "project": "ariel",
+  "status": "seeded with dummy content",
+  "created_by": "Claude",
+  "items": [
+    { "id": 1, "name": "first thing", "done": false },
+    { "id": 2, "name": "second thing", "done": true },
+    { "id": 3, "name": "third thing", "done": false }
+  ]
+}
